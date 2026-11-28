@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep this academic demo as one scrollable index route with five anchor sections because the supplied brief explicitly requests a single-page presentation.
+- Keep verified expense calculations in a browser-safe data module and test the anomaly boundary because the displayed financial rule must match the sample totals.
+- Embed the external dashboard rather than duplicate it; retain a new-tab link so it remains accessible when embedding is unavailable.
